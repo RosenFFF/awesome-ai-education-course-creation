@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Open Source LMS & Course Platforms",
+    "query": "open source lms OR course platform nextjs python stars:>200 pushed:>2025-06-01",
+    "target_category": "opensource-lms-platforms"
+  },
+  {
+    "label": "AI Tutor & Interactive Learning",
+    "query": "ai tutor open source OR interactive learning llm stars:>150 pushed:>2025-06-01",
+    "target_category": "ai-tutor-rag-assistants"
+  },
+  {
+    "label": "Docs & Ebook Publishing",
+    "query": "ebook generator markdown OR docs publishing fumadocs vitepress stars:>300 pushed:>2025-06-01",
+    "target_category": "ebook-docs-publishing"
+  },
+  {
+    "label": "Screen Recording & Course Video",
+    "query": "open source screen recorder OR loom alternative stars:>300 pushed:>2025-06-01",
+    "target_category": "recording-course-production"
+  }
+]

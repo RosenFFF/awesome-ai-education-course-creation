@@ -1,0 +1,27 @@
+{
+  "last_scan_at": "2026-12-29T04:16:04Z",
+  "reserved_slots": [
+    {
+      "slot_id": "EDU-01",
+      "category": "ai-tutor-rag-assistants",
+      "topic": "面向课程学员的私有化语音/图文 AI 助教一键部署模板",
+      "status": "待补充",
+      "notes": "追踪低幻觉引用原文页码与时间戳的课程 RAG 方案"
+    },
+    {
+      "slot_id": "EDU-02",
+      "category": "paid-platforms-china-global",
+      "topic": "2026+ 国内外知识付费平台抽成、提现与私域导流规则对比表",
+      "status": "待补充",
+      "notes": "持续更新小报童/知识星球/Skool/Gumroad/Whop 费率"
+    },
+    {
+      "slot_id": "EDU-03",
+      "category": "launch-funnels-pricing",
+      "topic": "免费开源仓库 → 7 天邮件/社群公开课 → 训练营转化完整漏斗模板",
+      "status": "待补充",
+      "notes": "沉淀可直接套用的发售排期表与转化话术"
+    }
+  ],
+  "auto_discovered": []
+}

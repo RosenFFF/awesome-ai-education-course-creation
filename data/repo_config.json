@@ -1,0 +1,21 @@
+{
+  "repo_key": "education",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-education-course-creation",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-education-course-creation",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-education-course-creation/",
+  "title": "Awesome AI Knowledge Products, Courses & Private Community Playbook",
+  "subtitle": "AI 知识付费产品打造、数字课程、训练营与私域教育交付全景库：课程设计、互动课件与电子书、开源 LMS 与会员平台、AI 助教 RAG、录课工具、支付发售与防盗版运营",
+  "github_description": "AI 知识付费产品打造、数字课程、训练营与私域教育交付全景库：课程框架设计、电子书/互动文档出版、开源 LMS 平台、AI 助教与智能评测、录课剪辑工具、私域社群留存与发射变现 SOP（含可视化门户与定时更新）",
+  "topics": [
+    "course-creation",
+    "edtech",
+    "knowledge-commerce",
+    "lms",
+    "ai-tutor",
+    "ebook-publishing",
+    "creator-economy",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    D[\"01 课程与产品设计<br>痛点调研 / 大纲 / 电子书\"] --> P[\"02 内容生产与互动<br>录课工具 / 互动课件 / AI 助教\"] --> H[\"03 交付平台与社群<br>开源 LMS / 知识星球 / 会员站\"] --> L[\"04 发售转化与复购<br>公开课发射 / 分销裂变 / 续费\"]"
+}
